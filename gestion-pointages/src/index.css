@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --isi-navy: #082552;
+    --isi-navy-light: #0d336e;
+    --isi-blue: #0066b3;
+    --isi-cyan: #5eb9d3;
+    --isi-bg: #f4f5f7;
+  }
+
+  body {
+    background-color: var(--isi-bg);
+    @apply text-slate-800 antialiased;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  body {
+    background: #fff !important;
+  }
+}
